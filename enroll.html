@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Enroll | Tutoria Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <nav class="navbar">
+
+        <div class="logo">
+            <img src="logo.png" alt="logo">
+            <h2>Tutoria Academy</h2>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="subjects.html">Subjects</a></li>
+            <li><a href="teachers.html">Instructor</a></li>
+            <li><a href="fees.html">Fees</a></li>
+            <li><a class="active" href="enroll.html">Enroll</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+<!-- ENROLL SECTION -->
+<section class="subjects">
+
+    <h2>Student Enrollment Form</h2>
+
+    <p style="text-align:center; max-width:800px; margin:auto;">
+        Fill in your details below to join Tutoria Academy.
+        We will contact you after submission.
+    </p>
+
+    <!-- FORM START (CONNECTED TO YOUR GOOGLE SCRIPT) -->
+    <div class="form-container">
+
+        <form action="https://script.google.com/macros/s/AKfycbwB48aIazff_OK-9LOnDpS2Vo0OoxXU01tRYdqPKpzzOva163dl40itLYyWiq-EGZXvFA/exec" method="POST">
+
+            <input type="text" name="fullname" placeholder="Full Name" required>
+
+            <input type="text" name="phone" placeholder="Phone Number" required>
+
+            <input type="email" name="email" placeholder="Email Address">
+
+            <input type="text" name="school" placeholder="School Name">
+
+            <select name="grade" required>
+                <option value="">Select Grade</option>
+                <option>Grade 6</option>
+                <option>Grade 7</option>
+                <option>Grade 8</option>
+                <option>Grade 9</option>
+                <option>Grade 10</option>
+                <option>Grade 11</option>
+                <option>A/L</option>
+            </select>
+
+            <select name="subject" required>
+                <option value="">Select Subject</option>
+                <option>English</option>
+                <option>Science</option>
+                <option>Mathematics</option>
+            </select>
+
+            <select name="plan" required>
+                <option value="">Select Fee Plan</option>
+                <option>Monthly (4 Classes - Rs. 2000)</option>
+                <option>Per Class (Rs. 600 per hour)</option>
+            </select>
+
+            <input type="text" name="time" placeholder="Preferred Class Time">
+
+            <textarea name="message" rows="4" placeholder="Any message..."></textarea>
+
+            <button type="submit">Submit Enrollment</button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- AFTER SUBMISSION INFO -->
+<section class="about-preview">
+
+    <h2>What Happens Next?</h2>
+
+    <div class="about-box">
+        <p>
+            After submitting your form, we will contact you via phone or WhatsApp
+            to confirm your class schedule and enrollment.
+        </p>
+    </div>
+
+</section>
+
+<!-- CTA -->
+<section class="cta">
+
+    <h2>Start Learning Today</h2>
+    <p>Join Tutoria Academy and improve your results.</p>
+
+    <a href="fees.html" class="btn">View Fees</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2026 Tutoria Academy. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
